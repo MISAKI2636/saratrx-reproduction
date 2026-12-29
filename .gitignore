@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# 模型权重与检查点（体积大，需从原仓库下载）
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+
+# 编译产物
+build/
+dist/
+*.so
+*.o
+
+# 数据（需自行下载）
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# 训练产物 / 日志
+work_dirs/
+output/
+output_dir/
+runs/
+*.log
+events.out.tfevents.*
+
+# 系统
+.DS_Store
+Thumbs.db
