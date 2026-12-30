@@ -2,8 +2,6 @@
 
 > **English** — A reproduction study of *SARATR-X* (Li et al., IEEE TIP 2025), a foundation model for synthetic-aperture-radar (SAR) automatic target recognition. It covers three pipelines from the paper: MAE-style self-supervised pretraining (HiViT backbone), few-shot classification (CLIP/CoOp/CoCoOp MIM linear probing), and detection finetuning (mmdetection 3.0 + HiViT on SSDD). Code is adapted from the [official repository](https://github.com/waterdisappear/SARATR-X).
 
-## 这是什么
-
 本仓库是对论文 **《SARATR-X: Towards Building a Foundation Model for SAR Target Recognition》** 的复现记录，代码整理自 OpenBayes GPU 平台与本机（Dell 笔记本）的运行环境导出。
 
 - **论文**：Li, Weijie, Wei Yang, Yuenan Hou, Li Liu, Yongxiang Liu, Xiang Li. *SARATR-X: Toward Building a Foundation Model for SAR Target Recognition*. IEEE Transactions on Image Processing, vol. 34, pp. 869–884, 2025. DOI: [10.1109/TIP.2025.3531988](https://doi.org/10.1109/TIP.2025.3531988)
