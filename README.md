@@ -1,12 +1,12 @@
 # SARATR-X 复现 · HiViT 少样本分类与检测迁移
 
-**中文摘要**　在合成孔径雷达（SAR）图像上复现 SARATR-X 的少样本分类流程。冻结 HiViT 骨干的大部分参数，每类用 5 个标注样本训练。10 个随机种子的历史测试记录中，宏平均 F1 约为 **49.2%–51.7%**。
-
-**Abstract**　This reproduction evaluates pretrained HiViT features on synthetic aperture radar images with five labeled examples per class. Only the final normalization layer and classification head are trainable. Across ten seeds, reported test macro-F1 ranged from approximately 49.2% to 51.7%.
+在合成孔径雷达（SAR）图像上复现 SARATR-X 的少样本分类流程。冻结 HiViT 骨干的大部分参数，每类用 5 个标注样本训练。10 个随机种子的历史测试记录中，宏平均 F1 约为 **49.2%–51.7%**。
 
 **个人工作**　我在本机和 OpenBayes GPU 环境中整理了训练流程，运行少样本分类实验，并为六类目标检测调整数据路径、批大小和数据加载进程数。模型主体及训练框架来自 [SARATR-X 原项目](https://github.com/waterdisappear/SARATR-X)。
 
 [实验 Notebook](paper_reproduction.ipynb) · [分类训练器](code/classification/trainers/MIM_linear.py#L51-L124) · [检测配置](code/detection/configs/_hivit_/hivit_base_SSDD.py) · [相关 YOLO 实验](https://github.com/MISAKI2636/sar-oriented-detection)
+
+[结果来源与复现范围](docs/results.md)
 
 ## 实验结果 · 5-shot 分类
 
